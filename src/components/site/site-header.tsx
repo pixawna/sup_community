@@ -79,14 +79,17 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <a
-          href="https://docs.superplane.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-primary ml-auto hidden h-10 shrink-0 px-4 font-mono text-[11px] font-medium uppercase tracking-[0.04em] sm:inline-flex"
-        >
-          Try superplane now
-        </a>
+        {/* Keep visibility off the button: its shared display rule is unlayered. */}
+        <div className="ml-auto hidden shrink-0 sm:block">
+          <a
+            href="https://docs.superplane.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary h-10 px-4 font-mono text-[11px] font-medium uppercase tracking-[0.04em]"
+          >
+            Try superplane now
+          </a>
+        </div>
 
         <button
           type="button"
@@ -131,14 +134,16 @@ export function SiteHeader() {
             inactiveClassName={`${navLabel} rounded-lg px-4 py-3 text-[var(--mist)] transition hover:bg-white/6 hover:text-[var(--cloud)]`}
           />
         ))}
-        <a
-          href="https://docs.superplane.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-primary mt-2 h-11 shrink-0 px-6 font-mono text-[11px] font-medium uppercase tracking-[0.04em] sm:hidden"
-        >
-          Try superplane now
-        </a>
+        <div className="mt-2 sm:hidden">
+          <a
+            href="https://docs.superplane.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary h-11 w-full px-6 font-mono text-[11px] font-medium uppercase tracking-[0.04em]"
+          >
+            Try superplane now
+          </a>
+        </div>
       </nav>
     </header>
   );

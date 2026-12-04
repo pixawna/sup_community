@@ -20,6 +20,21 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Responsive regression check
+
+The focused Chromium check measures the Playground hero at 320px, 375px, and
+1440px, including its actions, mobile menu, and `/playgrounds` alias. It runs
+separately from the Vitest unit tests against the production build:
+
+```bash
+npx playwright install chromium
+npm run build
+npm run test:responsive
+```
+
+The test starts a production server on port 8000, or reuses an existing local
+server outside CI. Failure traces are saved in `test-results/`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
