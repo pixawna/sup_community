@@ -46,12 +46,12 @@ export function PlaygroundHero() {
       className="flex flex-1 items-center py-10 lg:py-14"
     >
       <div className="hero-shell relative grid w-full gap-0 overflow-hidden rounded-[28px] lg:grid-cols-[1.08fr_0.92fr]">
-        <div className="flex flex-col justify-center px-7 py-12 sm:px-10 lg:px-16 lg:py-18">
+        <div className="flex min-w-0 flex-col justify-center px-5 py-12 sm:px-10 lg:px-16 lg:py-18">
           <p className="eyebrow relative z-10">Playground</p>
 
           <h1
             id="playground-hero-title"
-            className="relative z-10 mt-6 max-w-4xl text-5xl font-semibold tracking-[-0.06em] text-[var(--foreground)] sm:text-6xl xl:text-[5.4rem] xl:leading-[0.95]"
+            className="relative z-10 mt-6 max-w-4xl text-4xl font-semibold tracking-[-0.06em] text-[var(--foreground)] sm:text-6xl xl:text-[5.4rem] xl:leading-[0.95]"
           >
             Experiment with workflow ideas before they reach production
           </h1>
@@ -77,7 +77,7 @@ export function PlaygroundHero() {
           </div>
         </div>
 
-        <div className="relative z-10 flex items-center justify-center px-6 pb-8 pt-2 sm:px-10 lg:px-12 lg:py-16">
+        <div className="relative z-10 flex min-w-0 items-center justify-center px-4 pb-8 pt-2 sm:px-10 lg:px-12 lg:py-16">
           <div className="hero-card w-full max-w-[640px] rounded-[26px] p-5 sm:p-6">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
@@ -95,7 +95,7 @@ export function PlaygroundHero() {
               {experiments.map((experiment) => (
                 <li
                   key={experiment.step}
-                  className="flex items-start justify-between gap-4 bg-[var(--pitch)] px-4 py-4 sm:px-5"
+                  className="flex flex-col items-start justify-between gap-4 bg-[var(--pitch)] px-4 py-4 sm:flex-row sm:px-5"
                 >
                   <div className="flex min-w-0 gap-4">
                     <span className="font-mono text-sm font-medium text-[var(--orange)]">
